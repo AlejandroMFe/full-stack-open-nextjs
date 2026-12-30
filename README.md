@@ -1,0 +1,1 @@
+course of fullstack nextjs from https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-nextjs/chapter-1
